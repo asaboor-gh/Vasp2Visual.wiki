@@ -1,2 +1,2 @@
-# Welcome to the VPP_PS wiki!
+# Welcome to the Vasp2Visual wiki!
 ## Powershell Scripts for post processing of Vasp calculations are coming soon!
